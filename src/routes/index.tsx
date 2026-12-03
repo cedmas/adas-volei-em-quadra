@@ -38,9 +38,9 @@ function Reveal({ children, className = "" }: { children: ReactNode; className?:
   return <div ref={ref} className={`reveal ${className}`}>{children}</div>;
 }
 
-function Kicker({ children, light = false }: { children: ReactNode; light?: boolean }) {
+function Kicker({ children, light = false, center = false }: { children: ReactNode; light?: boolean; center?: boolean }) {
   return (
-    <p className={`mb-4 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.25em] ${light ? "text-deep-foreground/80" : "text-brand-red"}`}>
+    <p className={`mb-4 flex items-center gap-3 ${center ? "justify-center" : ""} text-xs font-semibold uppercase tracking-[0.25em] ${light ? "text-deep-foreground/80" : "text-brand-red"}`}>
       <span className="h-px w-8 bg-brand-red" />
       {children}
     </p>
@@ -373,7 +373,7 @@ function Index() {
       <section className="bg-muted py-28">
         <div className="mx-auto max-w-6xl px-6">
           <Reveal className="text-center">
-            <Kicker>06 · Investimento</Kicker>
+            <Kicker center>06 · Investimento</Kicker>
             <Title>Um time de comunicação ao lado da ADAS</Title>
           </Reveal>
           <Reveal className="mx-auto mt-16 max-w-3xl">
