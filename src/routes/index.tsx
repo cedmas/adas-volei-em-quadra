@@ -12,6 +12,9 @@ import quadraImg from "@/assets/quadra_rede_final.jpg.asset.json";
 import logoImg from "@/assets/logo_adas_nova.png.asset.json";
 import sarahImg from "@/assets/sarah_eleuterio.jpg.asset.json";
 
+const SITE_ORIGIN = "https://adas.saraheleuterio.com.br";
+const SHARE_IMAGE = `${SITE_ORIGIN}${logoImg.url}`;
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -20,7 +23,10 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "Vôlei ADAS | Proposta de marketing e comunicação" },
       { property: "og:description", content: "Domine a arena, conquiste a vida. Uma comunicação à altura do trabalho da ADAS." },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: `${SITE_ORIGIN}/` },
+      { property: "og:image", content: SHARE_IMAGE },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: SHARE_IMAGE },
     ],
   }),
   component: Index,
