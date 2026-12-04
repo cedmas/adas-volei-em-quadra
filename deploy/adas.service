@@ -1,0 +1,16 @@
+# Copie para /etc/systemd/system/adas.service
+[Unit]
+Description=Proposta Vôlei ADAS (adas.saraheleuterio.com.br)
+After=network.target
+
+[Service]
+WorkingDirectory=/var/www/adas
+ExecStart=/usr/bin/node .output/server/index.mjs
+Environment=HOST=127.0.0.1
+Environment=PORT=3000
+Restart=always
+User=adas
+Group=adas
+
+[Install]
+WantedBy=multi-user.target
