@@ -9,7 +9,7 @@ import equipeImg from "@/assets/equipe_unida.jpg.asset.json";
 import bastidoresImg from "@/assets/bastidores_gravacao.jpg.asset.json";
 import treinoImg from "@/assets/manchete_treino.jpg.asset.json";
 import quadraImg from "@/assets/quadra_rede_final.jpg.asset.json";
-import logoImg from "@/assets/logo_adas.jpg.asset.json";
+import logoImg from "@/assets/logo_adas_nova.png.asset.json";
 import sarahImg from "@/assets/sarah_eleuterio.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
@@ -40,8 +40,8 @@ function Reveal({ children, className = "" }: { children: ReactNode; className?:
 
 function Kicker({ children, light = false, center = false }: { children: ReactNode; light?: boolean; center?: boolean }) {
   return (
-    <p className={`mb-4 flex items-center gap-3 ${center ? "justify-center" : ""} text-xs font-semibold uppercase tracking-[0.25em] ${light ? "text-deep-foreground/80" : "text-brand-red"}`}>
-      <span className="h-px w-8 bg-brand-red" />
+    <p className={`mb-4 flex items-center gap-3 ${center ? "justify-center" : ""} text-xs font-semibold uppercase tracking-[0.25em] ${light ? "text-deep-foreground/80" : "text-brand-orange"}`}>
+      <span className="h-px w-8 bg-brand-orange" />
       {children}
     </p>
   );
@@ -124,7 +124,7 @@ function Index() {
           </span>
         </header>
         <div className="relative z-10 mx-auto w-full max-w-6xl px-6 pb-20 pt-40 text-deep-foreground">
-          <p className="mb-6 text-xs font-semibold uppercase tracking-[0.3em] text-brand-red">Marketing e comunicação</p>
+          <p className="mb-6 text-xs font-semibold uppercase tracking-[0.3em] text-brand-orange">Marketing e comunicação</p>
           <h1 className="font-display text-7xl font-bold uppercase italic leading-[0.85] md:text-[9rem]">
             Vôlei<br />ADAS
           </h1>
@@ -137,7 +137,7 @@ function Index() {
           </p>
           <a
             href="#objetivo"
-            className="mt-10 inline-flex items-center gap-3 rounded-full bg-brand-red px-8 py-4 text-sm font-semibold uppercase tracking-wider text-brand-red-foreground transition hover:scale-105"
+            className="mt-10 inline-flex items-center gap-3 rounded-full bg-brand-orange px-8 py-4 text-sm font-semibold uppercase tracking-wider text-brand-orange-foreground transition hover:scale-105"
           >
             Conheça o projeto <ArrowDown className="h-4 w-4" />
           </a>
@@ -174,7 +174,7 @@ function Index() {
         <Reveal className="mt-20 rounded-3xl bg-deep px-8 py-16 text-center text-deep-foreground md:px-20">
           <p className="font-display text-3xl font-semibold uppercase italic leading-tight md:text-5xl">
             Transformar a comunicação digital em uma ferramenta de valorização do trabalho da ADAS,
-            <span className="text-brand-red"> fidelizando as atuais atletas e atraindo novas integrantes.</span>
+            <span className="text-brand-orange"> fidelizando as atuais atletas e atraindo novas integrantes.</span>
           </p>
         </Reveal>
       </section>
@@ -277,7 +277,7 @@ function Index() {
                 <ul className="mt-6 space-y-3">
                   {s.itens.map((i) => (
                     <li key={i} className="flex gap-3 text-sm text-muted-foreground">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-brand-red" />
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-brand-orange" />
                       {i}
                     </li>
                   ))}
@@ -305,7 +305,7 @@ function Index() {
                 { icon: MapPin, v: "Recife e RMR", d: "área de cobertura" },
               ].map((x) => (
                 <div key={x.v} className="rounded-2xl border border-deep-foreground/15 p-5">
-                  <x.icon className="h-5 w-5 text-brand-red" />
+                  <x.icon className="h-5 w-5 text-brand-orange" />
                   <p className="mt-4 font-display text-2xl font-bold uppercase italic leading-none">{x.v}</p>
                   <p className="mt-1 text-xs text-deep-foreground/70">{x.d}</p>
                 </div>
@@ -398,8 +398,8 @@ function Index() {
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">Não está incluído</p>
                   <ul className="mt-5 space-y-3">
-                    <li className="flex gap-3 text-sm text-muted-foreground"><X className="h-4 w-4 shrink-0 text-brand-red" />Investimento em tráfego pago, que poderá ser contratado separadamente</li>
-                    <li className="flex gap-3 text-sm text-muted-foreground"><X className="h-4 w-4 shrink-0 text-brand-red" />Captações presenciais fora do Recife e da Região Metropolitana</li>
+                    <li className="flex gap-3 text-sm text-muted-foreground"><X className="h-4 w-4 shrink-0 text-brand-orange" />Investimento em tráfego pago, que poderá ser contratado separadamente</li>
+                    <li className="flex gap-3 text-sm text-muted-foreground"><X className="h-4 w-4 shrink-0 text-brand-orange" />Captações presenciais fora do Recife e da Região Metropolitana</li>
                   </ul>
                 </div>
               </div>

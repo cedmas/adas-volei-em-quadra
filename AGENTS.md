@@ -31,5 +31,5 @@ use the editor.
 
 ## Project rules
 - The site is a single-page proposal in src/routes/index.tsx, modeled on the 3 Marias proposal project; keep sections numbered "NN · Título" in that order. Why: the user wants the same proposal format across clients.
-- Brand colors live as tokens (primary = ADAS blue, brand-red, deep navy) in src/styles.css; display font Barlow Condensed italic uppercase, body Manrope. Why: matches the ADAS logo.
-- Photos are Lovable Assets pointers in src/assets/*.asset.json; favicon is the logo's "A" symbol in public/favicon.png. Why: keep binaries out of the repo.
+- Brand colors live as tokens (primary = ADAS navy, brand-orange, deep navy) in src/styles.css; display font Barlow Condensed italic uppercase, body Manrope. Why: matches the ADAS logo.
+- Photos are Lovable Assets pointers in src/assets/*.asset.json; favicon is the "A" letter cropped from the logo wordmark in public/favicon.png. Why: keep binaries out of the repo.
